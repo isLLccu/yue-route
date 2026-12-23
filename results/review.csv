@@ -1,0 +1,361 @@
+﻿query,start,end,kind,base_pair,base,review_pair,review
+我而家喺太古，想去兆康呀,太古,兆康,trad,太古 → 兆康,right,太古 → 兆康,right
+我而家喺何文田，想去太古呀,何文田,太古,simp,何文田 → 太古,right,何文田 → 太古,right
+喺Tai Koo去葵芳要轉幾次車？,太古,葵芳,en,太古 → 葵芳,right,太古 → 葵芳,right
+喺黃大仙去古要轉幾次車？,黃大仙,太古,zh_del,,defer,,defer
+由灣古去柴灣點搭？,太古,柴灣,zh_sub,,defer,,defer
+喺堅尼地城去太古古要轉幾次車？,堅尼地城,太古,zh_dup,,defer,堅尼地城 → 太古,right
+由古太去太子點搭？,太古,太子,zh_swap,,defer,太古 → 太子,right
+我而家喺何文田，想去taioo呀,何文田,太古,en_del,何文田 → 太古,right,何文田 → 太古,right
+唔該，tfikoo去柴灣點樣搭？,太古,柴灣,en_sub,太古 → 柴灣,right,太古 → 柴灣,right
+喺九龍塘去atikoo要轉幾次車？,九龍塘,太古,en_swap,九龍塘 → 太古,right,九龍塘 → 太古,right
+我而家喺太古中心，想去葵芳呀,,葵芳,unlisted,,defer,,defer
+从堅尼地城到太古巴士總站旁怎么走？,堅尼地城,,place,,defer,,defer
+我而家喺筲箕灣，想去兆康呀,筲箕灣,兆康,trad,筲箕灣 → 兆康,right,筲箕灣 → 兆康,right
+喺尖沙咀去筲箕湾要轉幾次車？,尖沙咀,筲箕灣,simp,尖沙咀 → 筲箕灣,right,尖沙咀 → 筲箕灣,right
+唔該，Shau Kei Wan去石門點樣搭？,筲箕灣,石門,en,筲箕灣 → 石門,right,筲箕灣 → 石門,right
+从九龍塘到筲箕怎么走？,九龍塘,筲箕灣,zh_del,九龍塘 → 筲箕灣,right,九龍塘 → 筲箕灣,right
+喺筲箕田去迪士尼要轉幾次車？,筲箕灣,迪士尼,zh_sub,筲箕灣 → 迪士尼,right,筲箕灣 → 迪士尼,right
+由荔枝角去筲箕灣灣點搭？,荔枝角,筲箕灣,zh_dup,,defer,荔枝角 → 筲箕灣,right
+我而家喺箕筲灣，想去粉嶺呀,筲箕灣,粉嶺,zh_swap,,defer,筲箕灣 → 粉嶺,right
+堅尼地城 → saukeiwan,堅尼地城,筲箕灣,en_del,堅尼地城 → 筲箕灣,right,堅尼地城 → 筲箕灣,right
+喺shaukeiwpn去黃大仙要轉幾次車？,筲箕灣,黃大仙,en_sub,筲箕灣 → 黃大仙,right,筲箕灣 → 黃大仙,right
+由大水坑去sahukeiwan點搭？,大水坑,筲箕灣,en_swap,大水坑 → 筲箕灣,right,大水坑 → 筲箕灣,right
+我而家喺筲箕灣中心，想去觀塘呀,,觀塘,unlisted,,defer,,defer
+喺迪士尼去筲箕灣廣場要轉幾次車？,迪士尼,,place,,defer,,defer
+喺黃大仙去大圍要轉幾次車？,黃大仙,大圍,trad,黃大仙 → 大圍,right,黃大仙 → 大圍,right
+从海洋公園到黄大仙怎么走？,海洋公園,黃大仙,simp,海洋公園 → 黃大仙,right,海洋公園 → 黃大仙,right
+我而家喺Wong Tai Sin，想去石硤尾呀,黃大仙,石硤尾,en,黃大仙 → 石硤尾,right,黃大仙 → 石硤尾,right
+从太子到黃大怎么走？,太子,黃大仙,zh_del,,defer,,defer
+喺河大仙去迪士尼要轉幾次車？,黃大仙,迪士尼,zh_sub,黃大仙 → 迪士尼,right,黃大仙 → 迪士尼,right
+由大圍去黃大仙仙點搭？,大圍,黃大仙,zh_dup,,defer,大圍 → 黃大仙,right
+喺大黃仙去堅尼地城要轉幾次車？,黃大仙,堅尼地城,zh_swap,,defer,黃大仙 → 堅尼地城,right
+柴灣 → wongtasin,柴灣,黃大仙,en_del,柴灣 → 黃大仙,right,柴灣 → 黃大仙,right
+由wongiaisin去葵芳點搭？,黃大仙,葵芳,en_sub,黃大仙 → 葵芳,right,黃大仙 → 葵芳,right
+喺葵芳去wongtiasin要轉幾次車？,葵芳,黃大仙,en_swap,葵芳 → 黃大仙,right,葵芳 → 黃大仙,right
+黃大仙南 → 佐敦,,佐敦,unlisted,,defer,,defer
+由朗屏去黃大仙廣場點搭？,朗屏,,place,,defer,,defer
+由大埔墟去大水坑點搭？,大埔墟,大水坑,trad,大埔墟 → 大水坑,right,大埔墟 → 大水坑,right
+我而家喺荔枝角，想去大埔墟呀,荔枝角,大埔墟,simp,荔枝角 → 大埔墟,right,荔枝角 → 大埔墟,right
+从Tai Po Market到粉嶺怎么走？,大埔墟,粉嶺,en,大埔墟 → 粉嶺,right,大埔墟 → 粉嶺,right
+我而家喺筲箕灣，想去大埔呀,筲箕灣,大埔墟,zh_del,,defer,,defer
+我而家喺大埔港，想去太子呀,大埔墟,太子,zh_sub,大埔墟 → 太子,right,大埔墟 → 太子,right
+由筲箕灣去大大埔墟點搭？,筲箕灣,大埔墟,zh_dup,,defer,筲箕灣 → 大埔墟,right
+由埔大墟去會展點搭？,大埔墟,會展,zh_swap,,defer,大埔墟 → 會展,right
+唔該，朗屏去taipoarket點樣搭？,朗屏,大埔墟,en_del,朗屏 → 大埔墟,right,朗屏 → 大埔墟,right
+喺teipomarket去大水坑要轉幾次車？,大埔墟,大水坑,en_sub,大埔墟 → 大水坑,right,大埔墟 → 大水坑,right
+喺觀塘去taipomarkte要轉幾次車？,觀塘,大埔墟,en_swap,觀塘 → 大埔墟,right,觀塘 → 大埔墟,right
+唔該，大埔墟北去太子點樣搭？,,太子,unlisted,,defer,,defer
+从粉嶺到大埔墟巴士總站旁怎么走？,粉嶺,,place,,defer,,defer
+喺堅尼地城去會展要轉幾次車？,堅尼地城,會展,trad,堅尼地城 → 會展,right,堅尼地城 → 會展,right
+荔枝角 → 坚尼地城,荔枝角,堅尼地城,simp,荔枝角 → 堅尼地城,right,荔枝角 → 堅尼地城,right
+唔該，Kennedy Town去銅鑼灣點樣搭？,堅尼地城,銅鑼灣,en,堅尼地城 → 銅鑼灣,right,堅尼地城 → 銅鑼灣,right
+粉嶺 → 堅地城,粉嶺,堅尼地城,zh_del,,defer,,defer
+我而家喺堅北地城，想去荃灣呀,堅尼地城,荃灣,zh_sub,堅尼地城 → 荃灣,right,堅尼地城 → 荃灣,right
+喺炮台山去堅尼地城城要轉幾次車？,炮台山,堅尼地城,zh_dup,,defer,炮台山 → 堅尼地城,right
+我而家喺堅尼城地，想去會展呀,堅尼地城,會展,zh_swap,堅尼地城 → 會展,right,堅尼地城 → 會展,right
+由海洋公園去kenneytown點搭？,海洋公園,堅尼地城,en_del,海洋公園 → 堅尼地城,right,海洋公園 → 堅尼地城,right
+从keknedytown到火炭怎么走？,堅尼地城,火炭,en_sub,堅尼地城 → 火炭,right,堅尼地城 → 火炭,right
+紅磡 → kenneydtown,紅磡,堅尼地城,en_swap,紅磡 → 堅尼地城,right,紅磡 → 堅尼地城,right
+从堅尼地城中心到大水坑怎么走？,,大水坑,unlisted,,defer,,defer
+从會展到堅尼地城商場怎么走？,會展,,place,,defer,,defer
+柴灣 → 大埔墟,柴灣,大埔墟,trad,柴灣 → 大埔墟,right,柴灣 → 大埔墟,right
+从銅鑼灣到柴湾怎么走？,銅鑼灣,柴灣,simp,銅鑼灣 → 柴灣,right,銅鑼灣 → 柴灣,right
+从Chai Wan到觀塘怎么走？,柴灣,觀塘,en,柴灣 → 觀塘,right,柴灣 → 觀塘,right
+由葵芳去灣點搭？,葵芳,柴灣,zh_del,,defer,,defer
+太灣 → 迪士尼,柴灣,迪士尼,zh_sub,,defer,,defer
+由荔枝角去柴灣灣點搭？,荔枝角,柴灣,zh_dup,,defer,荔枝角 → 柴灣,right
+从灣柴到銅鑼灣怎么走？,柴灣,銅鑼灣,zh_swap,灣仔 → 銅鑼灣,wrong,柴灣 → 銅鑼灣,right
+由粉嶺去chawan點搭？,粉嶺,柴灣,en_del,粉嶺 → 柴灣,right,粉嶺 → 柴灣,right
+由chaiwnn去銅鑼灣點搭？,柴灣,銅鑼灣,en_sub,柴灣 → 銅鑼灣,right,柴灣 → 銅鑼灣,right
+唔該，石硤尾去cahiwan點樣搭？,石硤尾,柴灣,en_swap,石硤尾 → 柴灣,right,石硤尾 → 柴灣,right
+喺柴灣新城去葵芳要轉幾次車？,,葵芳,unlisted,,defer,,defer
+荔枝角 → 柴灣巴士總站旁,荔枝角,,place,,defer,,defer
+唔該，大圍去調景嶺點樣搭？,大圍,調景嶺,trad,大圍 → 調景嶺,right,大圍 → 調景嶺,right
+从海洋公園到大围怎么走？,海洋公園,大圍,simp,海洋公園 → 大圍,right,海洋公園 → 大圍,right
+我而家喺Tai Wai，想去葵芳呀,大圍,葵芳,en,大圍 → 葵芳,right,大圍 → 葵芳,right
+喺葵芳去圍要轉幾次車？,葵芳,大圍,zh_del,,defer,,defer
+从大門到銅鑼灣怎么走？,大圍,銅鑼灣,zh_sub,,defer,,defer
+唔該，迪士尼去大圍圍點樣搭？,迪士尼,大圍,zh_dup,,defer,迪士尼 → 大圍,right
+喺圍大去太古要轉幾次車？,大圍,太古,zh_swap,香港大學 → 太古,wrong,大圍 → 太古,right
+喺紅磡去taiai要轉幾次車？,紅磡,大圍,en_del,紅磡 → 大圍,right,紅磡 → 大圍,right
+我而家喺tarwai，想去迪士尼呀,大圍,迪士尼,en_sub,大圍 → 迪士尼,right,大圍 → 迪士尼,right
+喺柴灣去tawiai要轉幾次車？,柴灣,大圍,en_swap,柴灣 → 大圍,right,柴灣 → 大圍,right
+从大圍中心到粉嶺怎么走？,,粉嶺,unlisted,,defer,,defer
+喺調景嶺去大圍廣場要轉幾次車？,調景嶺,,place,,defer,,defer
+銅鑼灣 → 大水坑,銅鑼灣,大水坑,trad,銅鑼灣 → 大水坑,right,銅鑼灣 → 大水坑,right
+从大埔墟到铜锣湾怎么走？,大埔墟,銅鑼灣,simp,大埔墟 → 銅鑼灣,right,大埔墟 → 銅鑼灣,right
+喺Causeway Bay去堅尼地城要轉幾次車？,銅鑼灣,堅尼地城,en,銅鑼灣 → 堅尼地城,right,銅鑼灣 → 堅尼地城,right
+荃灣 → 鑼灣,荃灣,銅鑼灣,zh_del,,defer,,defer
+喺銅鑼塘去筲箕灣要轉幾次車？,銅鑼灣,筲箕灣,zh_sub,銅鑼灣 → 筲箕灣,right,銅鑼灣 → 筲箕灣,right
+由葵芳去銅鑼灣灣點搭？,葵芳,銅鑼灣,zh_dup,,defer,葵芳 → 銅鑼灣,right
+唔該，鑼銅灣去朗屏點樣搭？,銅鑼灣,朗屏,zh_swap,,defer,銅鑼灣 → 朗屏,right
+喺柴灣去ausewaybay要轉幾次車？,柴灣,銅鑼灣,en_del,柴灣 → 銅鑼灣,right,柴灣 → 銅鑼灣,right
+喺caysewaybay去石門要轉幾次車？,銅鑼灣,石門,en_sub,銅鑼灣 → 石門,right,銅鑼灣 → 石門,right
+由荔枝角去causweaybay點搭？,荔枝角,銅鑼灣,en_swap,荔枝角 → 銅鑼灣,right,荔枝角 → 銅鑼灣,right
+从銅鑼灣北到觀塘怎么走？,,觀塘,unlisted,,defer,,defer
+唔該，太子去銅鑼灣商場點樣搭？,太子,,place,,defer,,defer
+我而家喺火炭，想去何文田呀,火炭,何文田,trad,火炭 → 何文田,right,火炭 → 何文田,right
+調景嶺 → 火炭,調景嶺,火炭,simp,調景嶺 → 火炭,right,調景嶺 → 火炭,right
+我而家喺Fo Tan，想去石門呀,火炭,石門,en,火炭 → 石門,right,火炭 → 石門,right
+从迪士尼到炭怎么走？,迪士尼,火炭,zh_del,,defer,,defer
+我而家喺西炭，想去荃灣呀,火炭,荃灣,zh_sub,火炭 → 荃灣,right,火炭 → 荃灣,right
+喺荃灣去火火炭要轉幾次車？,荃灣,火炭,zh_dup,,defer,荃灣 → 火炭,right
+喺炭火去迪士尼要轉幾次車？,火炭,迪士尼,zh_swap,,defer,火炭 → 迪士尼,right
+我而家喺朗屏，想去foan呀,朗屏,火炭,en_del,朗屏 → 火炭,right,朗屏 → 火炭,right
+唔該，wotan去葵芳點樣搭？,火炭,葵芳,en_sub,火炭 → 葵芳,right,火炭 → 葵芳,right
+从觀塘到ftoan怎么走？,觀塘,火炭,en_swap,觀塘 → 火炭,right,觀塘 → 火炭,right
+我而家喺火炭新城，想去何文田呀,,何文田,unlisted,,defer,,defer
+从大埔墟到火炭碼頭怎么走？,大埔墟,,place,,defer,,defer
+九龍塘 → 紅磡,九龍塘,紅磡,trad,九龍塘 → 紅磡,right,九龍塘 → 紅磡,right
+我而家喺何文田，想去九龙塘呀,何文田,九龍塘,simp,何文田 → 九龍塘,right,何文田 → 九龍塘,right
+我而家喺Kowloon Tong，想去銅鑼灣呀,九龍塘,銅鑼灣,en,九龍塘 → 銅鑼灣,right,九龍塘 → 銅鑼灣,right
+喺迪士尼去龍塘要轉幾次車？,迪士尼,九龍塘,zh_del,,defer,,defer
+由九龍角去堅尼地城點搭？,九龍塘,堅尼地城,zh_sub,,defer,,defer
+从迪士尼到九九龍塘怎么走？,迪士尼,九龍塘,zh_dup,,defer,迪士尼 → 九龍塘,right
+由龍九塘去調景嶺點搭？,九龍塘,調景嶺,zh_swap,,defer,九龍塘 → 調景嶺,right
+我而家喺紅磡，想去koloontong呀,紅磡,九龍塘,en_del,紅磡 → 九龍塘,right,紅磡 → 九龍塘,right
+由kowloxntong去炮台山點搭？,九龍塘,炮台山,en_sub,九龍塘 → 炮台山,right,九龍塘 → 炮台山,right
+由銅鑼灣去kowloonotng點搭？,銅鑼灣,九龍塘,en_swap,銅鑼灣 → 九龍塘,right,銅鑼灣 → 九龍塘,right
+唔該，九龍塘新城去會展點樣搭？,,會展,unlisted,,defer,,defer
+唔該，柴灣去九龍塘巴士總站旁點樣搭？,柴灣,,place,,defer,,defer
+我而家喺朗屏，想去筲箕灣呀,朗屏,筲箕灣,trad,朗屏 → 筲箕灣,right,朗屏 → 筲箕灣,right
+由太古去朗屏點搭？,太古,朗屏,simp,太古 → 朗屏,right,太古 → 朗屏,right
+Long Ping → 九龍塘,朗屏,九龍塘,en,朗屏 → 九龍塘,right,朗屏 → 九龍塘,right
+黃大仙 → 朗,黃大仙,朗屏,zh_del,,defer,,defer
+喺塘屏去葵芳要轉幾次車？,朗屏,葵芳,zh_sub,朗屏 → 葵芳,right,朗屏 → 葵芳,right
+从調景嶺到朗屏屏怎么走？,調景嶺,朗屏,zh_dup,,defer,調景嶺 → 朗屏,right
+屏朗 → 兆康,朗屏,兆康,zh_swap,元朗 → 兆康,wrong,朗屏 → 兆康,right
+迪士尼 → longing,迪士尼,朗屏,en_del,迪士尼 → 朗屏,right,迪士尼 → 朗屏,right
+由londping去葵芳點搭？,朗屏,葵芳,en_sub,朗屏 → 葵芳,right,朗屏 → 葵芳,right
+喺堅尼地城去longipng要轉幾次車？,堅尼地城,朗屏,en_swap,堅尼地城 → 朗屏,right,堅尼地城 → 朗屏,right
+从朗屏北到粉嶺怎么走？,,粉嶺,unlisted,,defer,,defer
+喺荔枝角去朗屏碼頭要轉幾次車？,荔枝角,,place,,defer,,defer
+喺海洋公園去荔枝角要轉幾次車？,海洋公園,荔枝角,trad,海洋公園 → 荔枝角,right,海洋公園 → 荔枝角,right
+我而家喺尖沙咀，想去海洋公园呀,尖沙咀,海洋公園,simp,尖沙咀 → 海洋公園,right,尖沙咀 → 海洋公園,right
+从Ocean Park到荃灣怎么走？,海洋公園,荃灣,en,海洋公園 → 荃灣,right,海洋公園 → 荃灣,right
+唔該，炮台山去海洋園點樣搭？,炮台山,海洋公園,zh_del,炮台山 → 海洋公園,right,炮台山 → 海洋公園,right
+唔該，海洋公北去堅尼地城點樣搭？,海洋公園,堅尼地城,zh_sub,海洋公園 → 堅尼地城,right,海洋公園 → 堅尼地城,right
+我而家喺荔枝角，想去海洋洋公園呀,荔枝角,海洋公園,zh_dup,,defer,荔枝角 → 海洋公園,right
+由海公洋園去迪士尼點搭？,海洋公園,迪士尼,zh_swap,海洋公園 → 迪士尼,right,海洋公園 → 迪士尼,right
+我而家喺堅尼地城，想去oceanark呀,堅尼地城,海洋公園,en_del,堅尼地城 → 海洋公園,right,堅尼地城 → 海洋公園,right
+喺ocearpark去筲箕灣要轉幾次車？,海洋公園,筲箕灣,en_sub,海洋公園 → 筲箕灣,right,海洋公園 → 筲箕灣,right
+唔該，荃灣去coeanpark點樣搭？,荃灣,海洋公園,en_swap,荃灣 → 海洋公園,right,荃灣 → 海洋公園,right
+海洋公園中心 → 石硤尾,,石硤尾,unlisted,,defer,,defer
+我而家喺大水坑，想去海洋公園巴士總站旁呀,大水坑,,place,,defer,,defer
+唔該，葵芳去石門點樣搭？,葵芳,石門,trad,葵芳 → 石門,right,葵芳 → 石門,right
+由筲箕灣去葵芳點搭？,筲箕灣,葵芳,simp,筲箕灣 → 葵芳,right,筲箕灣 → 葵芳,right
+从Kwai Fong到大水坑怎么走？,葵芳,大水坑,en,葵芳 → 大水坑,right,葵芳 → 大水坑,right
+唔該，迪士尼去葵點樣搭？,迪士尼,葵芳,zh_del,,defer,,defer
+唔該，葵門去堅尼地城點樣搭？,葵芳,堅尼地城,zh_sub,,defer,,defer
+从堅尼地城到葵葵芳怎么走？,堅尼地城,葵芳,zh_dup,,defer,堅尼地城 → 葵芳,right
+由芳葵去會展點搭？,葵芳,會展,zh_swap,,defer,葵芳 → 會展,right
+喺九龍塘去kwafong要轉幾次車？,九龍塘,葵芳,en_del,九龍塘 → 葵芳,right,九龍塘 → 葵芳,right
+喺kwaafong去銅鑼灣要轉幾次車？,葵芳,銅鑼灣,en_sub,葵芳 → 銅鑼灣,right,葵芳 → 銅鑼灣,right
+唔該，柴灣去kwiafong點樣搭？,柴灣,葵芳,en_swap,柴灣 → 葵芳,right,柴灣 → 葵芳,right
+由葵芳南去會展點搭？,,會展,unlisted,,defer,,defer
+唔該，黃大仙去葵芳商場點樣搭？,黃大仙,,place,,defer,,defer
+唔該，會展去尖沙咀點樣搭？,會展,尖沙咀,trad,會展 → 尖沙咀,right,會展 → 尖沙咀,right
+由荔枝角去会展點搭？,荔枝角,會展,simp,荔枝角 → 會展,right,荔枝角 → 會展,right
+唔該，Exhibition Centre去太古點樣搭？,會展,太古,en,會展 → 太古,right,會展 → 太古,right
+由粉嶺去會點搭？,粉嶺,會展,zh_del,,defer,,defer
+會角 → 紅磡,會展,紅磡,zh_sub,,defer,,defer
+喺柴灣去會會展要轉幾次車？,柴灣,會展,zh_dup,,defer,柴灣 → 會展,right
+从展會到荃灣怎么走？,會展,荃灣,zh_swap,,defer,會展 → 荃灣,right
+我而家喺荃灣，想去exhibtioncentre呀,荃灣,會展,en_del,荃灣 → 會展,right,荃灣 → 會展,right
+我而家喺exhkbitioncentre，想去炮台山呀,會展,炮台山,en_sub,會展 → 炮台山,right,會展 → 炮台山,right
+由筲箕灣去exhibitioncenrte點搭？,筲箕灣,會展,en_swap,筲箕灣 → 會展,right,筲箕灣 → 會展,right
+唔該，會展新城去荃灣點樣搭？,,荃灣,unlisted,,defer,,defer
+喺荔枝角去會展碼頭要轉幾次車？,荔枝角,,place,,defer,,defer
+我而家喺紅磡，想去會展呀,紅磡,會展,trad,紅磡 → 會展,right,紅磡 → 會展,right
+我而家喺荔枝角，想去红磡呀,荔枝角,紅磡,simp,荔枝角 → 紅磡,right,荔枝角 → 紅磡,right
+喺Hung Hom去柴灣要轉幾次車？,紅磡,柴灣,en,紅磡 → 柴灣,right,紅磡 → 柴灣,right
+炮台山 → 紅,炮台山,紅磡,zh_del,,defer,,defer
+城磡 → 銅鑼灣,紅磡,銅鑼灣,zh_sub,紅磡 → 銅鑼灣,right,紅磡 → 銅鑼灣,right
+由調景嶺去紅紅磡點搭？,調景嶺,紅磡,zh_dup,,defer,調景嶺 → 紅磡,right
+由磡紅去太子點搭？,紅磡,太子,zh_swap,,defer,紅磡 → 太子,right
+从大圍到hughom怎么走？,大圍,紅磡,en_del,大圍 → 紅磡,right,大圍 → 紅磡,right
+由hungeom去九龍塘點搭？,紅磡,九龍塘,en_sub,紅磡 → 九龍塘,right,紅磡 → 九龍塘,right
+由兆康去hunhgom點搭？,兆康,紅磡,en_swap,兆康 → 紅磡,right,兆康 → 紅磡,right
+我而家喺紅磡南，想去石硤尾呀,,石硤尾,unlisted,,defer,,defer
+我而家喺大水坑，想去紅磡商場呀,大水坑,,place,,defer,,defer
+由石硤尾去太古點搭？,石硤尾,太古,trad,石硤尾 → 太古,right,石硤尾 → 太古,right
+由迪士尼去石硖尾點搭？,迪士尼,石硤尾,simp,迪士尼 → 石硤尾,right,迪士尼 → 石硤尾,right
+喺Shek Kip Mei去荔枝角要轉幾次車？,石硤尾,荔枝角,en,石硤尾 → 荔枝角,right,石硤尾 → 荔枝角,right
+由黃大仙去硤尾點搭？,黃大仙,石硤尾,zh_del,黃大仙 → 石硤尾,right,黃大仙 → 石硤尾,right
+从石硤西到迪士尼怎么走？,石硤尾,迪士尼,zh_sub,石硤尾 → 迪士尼,right,石硤尾 → 迪士尼,right
+从何文田到石硤硤尾怎么走？,何文田,石硤尾,zh_dup,,defer,何文田 → 石硤尾,right
+硤石尾 → 尖沙咀,石硤尾,尖沙咀,zh_swap,,defer,石硤尾 → 尖沙咀,right
+从黃大仙到shkkipmei怎么走？,黃大仙,石硤尾,en_del,黃大仙 → 石硤尾,right,黃大仙 → 石硤尾,right
+唔該，shekkmpmei去迪士尼點樣搭？,石硤尾,迪士尼,en_sub,石硤尾 → 迪士尼,right,石硤尾 → 迪士尼,right
+喺尖沙咀去hsekkipmei要轉幾次車？,尖沙咀,石硤尾,en_swap,尖沙咀 → 石硤尾,right,尖沙咀 → 石硤尾,right
+唔該，石硤尾北去朗屏點樣搭？,,朗屏,unlisted,,defer,,defer
+我而家喺荔枝角，想去石硤尾廣場呀,荔枝角,,place,,defer,,defer
+喺佐敦去紅磡要轉幾次車？,佐敦,紅磡,trad,佐敦 → 紅磡,right,佐敦 → 紅磡,right
+唔該，太古去佐敦點樣搭？,太古,佐敦,simp,太古 → 佐敦,right,太古 → 佐敦,right
+由Jordan去兆康點搭？,佐敦,兆康,en,佐敦 → 兆康,right,佐敦 → 兆康,right
+海洋公園 → 佐,海洋公園,佐敦,zh_del,,defer,,defer
+从佐水到觀塘怎么走？,佐敦,觀塘,zh_sub,,defer,,defer
+从調景嶺到佐佐敦怎么走？,調景嶺,佐敦,zh_dup,,defer,調景嶺 → 佐敦,right
+我而家喺敦佐，想去觀塘呀,佐敦,觀塘,zh_swap,,defer,佐敦 → 觀塘,right
+唔該，兆康去joran點樣搭？,兆康,佐敦,en_del,兆康 → 佐敦,right,兆康 → 佐敦,right
+jordwn → 太古,佐敦,太古,en_sub,佐敦 → 太古,right,佐敦 → 太古,right
+喺觀塘去jodran要轉幾次車？,觀塘,佐敦,en_swap,觀塘 → 佐敦,right,觀塘 → 佐敦,right
+喺佐敦中心去大水坑要轉幾次車？,,大水坑,unlisted,,defer,,defer
+由黃大仙去佐敦巴士總站旁點搭？,黃大仙,,place,,defer,,defer
+唔該，觀塘去兆康點樣搭？,觀塘,兆康,trad,觀塘 → 兆康,right,觀塘 → 兆康,right
+太古 → 观塘,太古,觀塘,simp,太古 → 觀塘,right,太古 → 觀塘,right
+Kwun Tong → 佐敦,觀塘,佐敦,en,觀塘 → 佐敦,right,觀塘 → 佐敦,right
+喺佐敦去塘要轉幾次車？,佐敦,觀塘,zh_del,,defer,,defer
+唔該，東塘去銅鑼灣點樣搭？,觀塘,銅鑼灣,zh_sub,,defer,,defer
+由大圍去觀塘塘點搭？,大圍,觀塘,zh_dup,,defer,大圍 → 觀塘,right
+塘觀 → 筲箕灣,觀塘,筲箕灣,zh_swap,,defer,觀塘 → 筲箕灣,right
+我而家喺太子，想去kwntong呀,太子,觀塘,en_del,太子 → 觀塘,right,太子 → 觀塘,right
+由kwuntzng去荔枝角點搭？,觀塘,荔枝角,en_sub,觀塘 → 荔枝角,right,觀塘 → 荔枝角,right
+唔該，炮台山去wkuntong點樣搭？,炮台山,觀塘,en_swap,炮台山 → 觀塘,right,炮台山 → 觀塘,right
+从觀塘新城到太古怎么走？,,太古,unlisted,,defer,,defer
+唔該，朗屏去觀塘巴士總站旁點樣搭？,朗屏,,place,,defer,,defer
+何文田 → 海洋公園,何文田,海洋公園,trad,何文田 → 海洋公園,right,何文田 → 海洋公園,right
+唔該，兆康去何文田點樣搭？,兆康,何文田,simp,兆康 → 何文田,right,兆康 → 何文田,right
+由Ho Man Tin去迪士尼點搭？,何文田,迪士尼,en,何文田 → 迪士尼,right,何文田 → 迪士尼,right
+从迪士尼到文田怎么走？,迪士尼,何文田,zh_del,,defer,,defer
+从何河田到紅磡怎么走？,何文田,紅磡,zh_sub,何文田 → 紅磡,right,何文田 → 紅磡,right
+唔該，九龍塘去何文田田點樣搭？,九龍塘,何文田,zh_dup,,defer,九龍塘 → 何文田,right
+喺何田文去觀塘要轉幾次車？,何文田,觀塘,zh_swap,,defer,何文田 → 觀塘,right
+由炮台山去omantin點搭？,炮台山,何文田,en_del,炮台山 → 何文田,right,炮台山 → 何文田,right
+由homantiz去荔枝角點搭？,何文田,荔枝角,en_sub,何文田 → 荔枝角,right,何文田 → 荔枝角,right
+唔該，九龍塘去ohmantin點樣搭？,九龍塘,何文田,en_swap,九龍塘 → 何文田,right,九龍塘 → 何文田,right
+唔該，何文田新城去石門點樣搭？,,石門,unlisted,,defer,,defer
+从觀塘到何文田巴士總站旁怎么走？,觀塘,,place,,defer,,defer
+我而家喺尖沙咀，想去何文田呀,尖沙咀,何文田,trad,尖沙咀 → 何文田,right,尖沙咀 → 何文田,right
+我而家喺觀塘，想去尖沙咀呀,觀塘,尖沙咀,simp,觀塘 → 尖沙咀,right,觀塘 → 尖沙咀,right
+我而家喺Tsim Sha Tsui，想去太子呀,尖沙咀,太子,en,尖沙咀 → 太子,right,尖沙咀 → 太子,right
+唔該，觀塘去沙咀點樣搭？,觀塘,尖沙咀,zh_del,,defer,,defer
+由尖沙海去海洋公園點搭？,尖沙咀,海洋公園,zh_sub,尖沙咀 → 海洋公園,right,尖沙咀 → 海洋公園,right
+从九龍塘到尖沙咀咀怎么走？,九龍塘,尖沙咀,zh_dup,,defer,九龍塘 → 尖沙咀,right
+唔該，沙尖咀去九龍塘點樣搭？,尖沙咀,九龍塘,zh_swap,,defer,尖沙咀 → 九龍塘,right
+喺石門去tsimshatsu要轉幾次車？,石門,尖沙咀,en_del,石門 → 尖沙咀,right,石門 → 尖沙咀,right
+我而家喺tqimshatsui，想去太古呀,尖沙咀,太古,en_sub,尖沙咀 → 太古,right,尖沙咀 → 太古,right
+喺葵芳去tsimshtasui要轉幾次車？,葵芳,尖沙咀,en_swap,葵芳 → 尖沙咀,right,葵芳 → 尖沙咀,right
+从尖沙咀中心到會展怎么走？,,會展,unlisted,,defer,,defer
+由紅磡去尖沙咀碼頭點搭？,紅磡,,place,,defer,,defer
+喺調景嶺去兆康要轉幾次車？,調景嶺,兆康,trad,調景嶺 → 兆康,right,調景嶺 → 兆康,right
+喺石硤尾去调景岭要轉幾次車？,石硤尾,調景嶺,simp,石硤尾 → 調景嶺,right,石硤尾 → 調景嶺,right
+由Tiu Keng Leng去荃灣點搭？,調景嶺,荃灣,en,調景嶺 → 荃灣,right,調景嶺 → 荃灣,right
+我而家喺觀塘，想去調景呀,觀塘,調景嶺,zh_del,,defer,,defer
+喺調南嶺去堅尼地城要轉幾次車？,調景嶺,堅尼地城,zh_sub,調景嶺 → 堅尼地城,right,調景嶺 → 堅尼地城,right
+我而家喺柴灣，想去調景嶺嶺呀,柴灣,調景嶺,zh_dup,,defer,柴灣 → 調景嶺,right
+由調嶺景去大埔墟點搭？,調景嶺,大埔墟,zh_swap,,defer,調景嶺 → 大埔墟,right
+喺太子去tiukengleg要轉幾次車？,太子,調景嶺,en_del,太子 → 調景嶺,right,太子 → 調景嶺,right
+由tiukenileng去海洋公園點搭？,調景嶺,海洋公園,en_sub,調景嶺 → 海洋公園,right,調景嶺 → 海洋公園,right
+唔該，筲箕灣去tikuengleng點樣搭？,筲箕灣,調景嶺,en_swap,筲箕灣 → 調景嶺,right,筲箕灣 → 調景嶺,right
+調景嶺南 → 兆康,,兆康,unlisted,,defer,,defer
+我而家喺火炭，想去調景嶺碼頭呀,火炭,,place,,defer,,defer
+喺大水坑去佐敦要轉幾次車？,大水坑,佐敦,trad,大水坑 → 佐敦,right,大水坑 → 佐敦,right
+朗屏 → 大水坑,朗屏,大水坑,simp,朗屏 → 大水坑,right,朗屏 → 大水坑,right
+从Tai Shui Hang到調景嶺怎么走？,大水坑,調景嶺,en,大水坑 → 調景嶺,right,大水坑 → 調景嶺,right
+从紅磡到大水怎么走？,紅磡,大水坑,zh_del,,defer,,defer
+喺大塘坑去黃大仙要轉幾次車？,大水坑,黃大仙,zh_sub,大水坑 → 黃大仙,right,大水坑 → 黃大仙,right
+唔該，調景嶺去大水水坑點樣搭？,調景嶺,大水坑,zh_dup,,defer,調景嶺 → 大水坑,right
+我而家喺水大坑，想去粉嶺呀,大水坑,粉嶺,zh_swap,,defer,大水坑 → 粉嶺,right
+喺太古去tashuihang要轉幾次車？,太古,大水坑,en_del,太古 → 大水坑,right,太古 → 大水坑,right
+唔該，taishuirang去調景嶺點樣搭？,大水坑,調景嶺,en_sub,大水坑 → 調景嶺,right,大水坑 → 調景嶺,right
+唔該，堅尼地城去taishuhiang點樣搭？,堅尼地城,大水坑,en_swap,堅尼地城 → 大水坑,right,堅尼地城 → 大水坑,right
+大水坑中心 → 荔枝角,,荔枝角,unlisted,,defer,,defer
+喺黃大仙去大水坑巴士總站旁要轉幾次車？,黃大仙,,place,,defer,,defer
+从石門到銅鑼灣怎么走？,石門,銅鑼灣,trad,石門 → 銅鑼灣,right,石門 → 銅鑼灣,right
+从荃灣到石门怎么走？,荃灣,石門,simp,荃灣 → 石門,right,荃灣 → 石門,right
+Shek Mun → 銅鑼灣,石門,銅鑼灣,en,石門 → 銅鑼灣,right,石門 → 銅鑼灣,right
+唔該，大圍去門點樣搭？,大圍,石門,zh_del,,defer,,defer
+我而家喺石城，想去柴灣呀,石門,柴灣,zh_sub,,defer,,defer
+海洋公園 → 石門門,海洋公園,石門,zh_dup,,defer,海洋公園 → 石門,right
+从門石到炮台山怎么走？,石門,炮台山,zh_swap,,defer,石門 → 炮台山,right
+由銅鑼灣去shekmu點搭？,銅鑼灣,石門,en_del,銅鑼灣 → 石門,right,銅鑼灣 → 石門,right
+fhekmun → 荔枝角,石門,荔枝角,en_sub,石門 → 荔枝角,right,石門 → 荔枝角,right
+我而家喺葵芳，想去sehkmun呀,葵芳,石門,en_swap,葵芳 → 石門,right,葵芳 → 石門,right
+从石門新城到會展怎么走？,,會展,unlisted,,defer,,defer
+从大埔墟到石門碼頭怎么走？,大埔墟,,place,,defer,,defer
+喺粉嶺去紅磡要轉幾次車？,粉嶺,紅磡,trad,粉嶺 → 紅磡,right,粉嶺 → 紅磡,right
+唔該，海洋公園去粉岭點樣搭？,海洋公園,粉嶺,simp,海洋公園 → 粉嶺,right,海洋公園 → 粉嶺,right
+Fanling → 調景嶺,粉嶺,調景嶺,en,粉嶺 → 調景嶺,right,粉嶺 → 調景嶺,right
+我而家喺何文田，想去嶺呀,何文田,粉嶺,zh_del,,defer,,defer
+南嶺 → 尖沙咀,粉嶺,尖沙咀,zh_sub,,defer,,defer
+从銅鑼灣到粉嶺嶺怎么走？,銅鑼灣,粉嶺,zh_dup,,defer,銅鑼灣 → 粉嶺,right
+从嶺粉到堅尼地城怎么走？,粉嶺,堅尼地城,zh_swap,,defer,粉嶺 → 堅尼地城,right
+由大埔墟去fanlig點搭？,大埔墟,粉嶺,en_del,大埔墟 → 粉嶺,right,大埔墟 → 粉嶺,right
+唔該，faneing去太古點樣搭？,粉嶺,太古,en_sub,粉嶺 → 太古,right,粉嶺 → 太古,right
+我而家喺火炭，想去fanlnig呀,火炭,粉嶺,en_swap,火炭 → 粉嶺,right,火炭 → 粉嶺,right
+粉嶺北 → 朗屏,,朗屏,unlisted,,defer,,defer
+由紅磡去粉嶺廣場點搭？,紅磡,,place,,defer,,defer
+由迪士尼去朗屏點搭？,迪士尼,朗屏,trad,迪士尼 → 朗屏,right,迪士尼 → 朗屏,right
+唔該，筲箕灣去迪士尼點樣搭？,筲箕灣,迪士尼,simp,筲箕灣 → 迪士尼,right,筲箕灣 → 迪士尼,right
+唔該，Disneyland Resort去銅鑼灣點樣搭？,迪士尼,銅鑼灣,en,迪士尼 → 銅鑼灣,right,迪士尼 → 銅鑼灣,right
+唔該，觀塘去士尼點樣搭？,觀塘,迪士尼,zh_del,,defer,,defer
+唔該，迪士門去荃灣點樣搭？,迪士尼,荃灣,zh_sub,迪士尼 → 荃灣,right,迪士尼 → 荃灣,right
+兆康 → 迪士尼尼,兆康,迪士尼,zh_dup,,defer,兆康 → 迪士尼,right
+士迪尼 → 尖沙咀,迪士尼,尖沙咀,zh_swap,,defer,迪士尼 → 尖沙咀,right
+唔該，紅磡去disneylanresort點樣搭？,紅磡,迪士尼,en_del,紅磡 → 迪士尼,right,紅磡 → 迪士尼,right
+我而家喺disneylandrosort，想去黃大仙呀,迪士尼,黃大仙,en_sub,迪士尼 → 黃大仙,right,迪士尼 → 黃大仙,right
+尖沙咀 → disneylandreosrt,尖沙咀,迪士尼,en_swap,尖沙咀 → 迪士尼,right,尖沙咀 → 迪士尼,right
+喺迪士尼新城去大埔墟要轉幾次車？,,大埔墟,unlisted,,defer,,defer
+从柴灣到迪士尼巴士總站旁怎么走？,柴灣,,place,,defer,,defer
+荃灣 → 大埔墟,荃灣,大埔墟,trad,荃灣 → 大埔墟,right,荃灣 → 大埔墟,right
+由會展去荃湾點搭？,會展,荃灣,simp,會展 → 荃灣,right,會展 → 荃灣,right
+唔該，Tsuen Wan去朗屏點樣搭？,荃灣,朗屏,en,荃灣 → 朗屏,right,荃灣 → 朗屏,right
+从銅鑼灣到荃怎么走？,銅鑼灣,荃灣,zh_del,,defer,,defer
+由水灣去火炭點搭？,荃灣,火炭,zh_sub,,defer,,defer
+从火炭到荃荃灣怎么走？,火炭,荃灣,zh_dup,,defer,火炭 → 荃灣,right
+从灣荃到大圍怎么走？,荃灣,大圍,zh_swap,灣仔 → 大圍,wrong,荃灣 → 大圍,right
+唔該，粉嶺去tuenwan點樣搭？,粉嶺,荃灣,en_del,粉嶺 → 荃灣,right,粉嶺 → 荃灣,right
+thuenwan → 海洋公園,荃灣,海洋公園,en_sub,荃灣 → 海洋公園,right,荃灣 → 海洋公園,right
+喺太子去tsunewan要轉幾次車？,太子,荃灣,en_swap,太子 → 荃灣,right,太子 → 荃灣,right
+喺荃灣北去大圍要轉幾次車？,,大圍,unlisted,,defer,,defer
+从炮台山到荃灣商場怎么走？,炮台山,,place,,defer,,defer
+由荔枝角去炮台山點搭？,荔枝角,炮台山,trad,荔枝角 → 炮台山,right,荔枝角 → 炮台山,right
+佐敦 → 荔枝角,佐敦,荔枝角,simp,佐敦 → 荔枝角,right,佐敦 → 荔枝角,right
+从Lai Chi Kok到九龍塘怎么走？,荔枝角,九龍塘,en,荔枝角 → 九龍塘,right,荔枝角 → 九龍塘,right
+我而家喺粉嶺，想去荔角呀,粉嶺,荔枝角,zh_del,,defer,,defer
+角枝角 → 會展,荔枝角,會展,zh_sub,荔枝角 → 會展,right,荔枝角 → 會展,right
+唔該，黃大仙去荔枝枝角點樣搭？,黃大仙,荔枝角,zh_dup,,defer,黃大仙 → 荔枝角,right
+荔角枝 → 荃灣,荔枝角,荃灣,zh_swap,,defer,荔枝角 → 荃灣,right
+我而家喺大埔墟，想去laichiok呀,大埔墟,荔枝角,en_del,大埔墟 → 荔枝角,right,大埔墟 → 荔枝角,right
+由laikhikok去石門點搭？,荔枝角,石門,en_sub,荔枝角 → 石門,right,荔枝角 → 石門,right
+唔該，紅磡去laichikko點樣搭？,紅磡,荔枝角,en_swap,紅磡 → 荔枝角,right,紅磡 → 荔枝角,right
+喺荔枝角南去粉嶺要轉幾次車？,,粉嶺,unlisted,,defer,,defer
+由兆康去荔枝角碼頭點搭？,兆康,,place,,defer,,defer
+喺太子去尖沙咀要轉幾次車？,太子,尖沙咀,trad,太子 → 尖沙咀,right,太子 → 尖沙咀,right
+喺調景嶺去太子要轉幾次車？,調景嶺,太子,simp,調景嶺 → 太子,right,調景嶺 → 太子,right
+我而家喺Prince Edward，想去兆康呀,太子,兆康,en,太子 → 兆康,right,太子 → 兆康,right
+唔該，大埔墟去子點樣搭？,大埔墟,太子,zh_del,,defer,,defer
+太東 → 朗屏,太子,朗屏,zh_sub,,defer,,defer
+石硤尾 → 太子子,石硤尾,太子,zh_dup,,defer,石硤尾 → 太子,right
+由子太去炮台山點搭？,太子,炮台山,zh_swap,,defer,太子 → 炮台山,right
+唔該，紅磡去princeedwar點樣搭？,紅磡,太子,en_del,紅磡 → 太子,right,紅磡 → 太子,right
+由princgedward去紅磡點搭？,太子,紅磡,en_sub,太子 → 紅磡,right,太子 → 紅磡,right
+唔該，葵芳去prniceedward點樣搭？,葵芳,太子,en_swap,葵芳 → 太子,right,葵芳 → 太子,right
+我而家喺太子中心，想去海洋公園呀,,海洋公園,unlisted,,defer,,defer
+唔該，粉嶺去太子巴士總站旁點樣搭？,粉嶺,,place,,defer,,defer
+唔該，炮台山去朗屏點樣搭？,炮台山,朗屏,trad,炮台山 → 朗屏,right,炮台山 → 朗屏,right
+唔該，紅磡去炮台山點樣搭？,紅磡,炮台山,simp,紅磡 → 炮台山,right,紅磡 → 炮台山,right
+我而家喺Fortress Hill，想去大水坑呀,炮台山,大水坑,en,炮台山 → 大水坑,right,炮台山 → 大水坑,right
+从大水坑到台山怎么走？,大水坑,炮台山,zh_del,,defer,,defer
+唔該，炮台北去石硤尾點樣搭？,炮台山,石硤尾,zh_sub,炮台山 → 石硤尾,right,炮台山 → 石硤尾,right
+喺石硤尾去炮台台山要轉幾次車？,石硤尾,炮台山,zh_dup,,defer,石硤尾 → 炮台山,right
+从台炮山到大水坑怎么走？,炮台山,大水坑,zh_swap,,defer,炮台山 → 大水坑,right
+由九龍塘去fortressill點搭？,九龍塘,炮台山,en_del,九龍塘 → 炮台山,right,九龍塘 → 炮台山,right
+从fnrtresshill到太古怎么走？,炮台山,太古,en_sub,炮台山 → 太古,right,炮台山 → 太古,right
+从太古到fortreshsill怎么走？,太古,炮台山,en_swap,太古 → 炮台山,right,太古 → 炮台山,right
+喺炮台山中心去太子要轉幾次車？,,太子,unlisted,,defer,,defer
+唔該，觀塘去炮台山碼頭點樣搭？,觀塘,,place,,defer,,defer
+兆康 → 何文田,兆康,何文田,trad,兆康 → 何文田,right,兆康 → 何文田,right
+九龍塘 → 兆康,九龍塘,兆康,simp,九龍塘 → 兆康,right,九龍塘 → 兆康,right
+从Siu Hong到朗屏怎么走？,兆康,朗屏,en,兆康 → 朗屏,right,兆康 → 朗屏,right
+我而家喺大埔墟，想去康呀,大埔墟,兆康,zh_del,,defer,,defer
+唔該，兆河去柴灣點樣搭？,兆康,柴灣,zh_sub,兆康 → 柴灣,right,兆康 → 柴灣,right
+喺葵芳去兆康康要轉幾次車？,葵芳,兆康,zh_dup,,defer,葵芳 → 兆康,right
+喺康兆去柴灣要轉幾次車？,兆康,柴灣,zh_swap,康城 → 柴灣,wrong,兆康 → 柴灣,right
+何文田 → iuhong,何文田,兆康,en_del,何文田 → 兆康,right,何文田 → 兆康,right
+我而家喺siuvong，想去何文田呀,兆康,何文田,en_sub,兆康 → 何文田,right,兆康 → 何文田,right
+唔該，紅磡去siuohng點樣搭？,紅磡,兆康,en_swap,紅磡 → 兆康,right,紅磡 → 兆康,right
+兆康北 → 柴灣,,柴灣,unlisted,,defer,,defer
+我而家喺葵芳，想去兆康碼頭呀,葵芳,,place,,defer,,defer

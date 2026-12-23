@@ -1,0 +1,76 @@
+{
+  "stress": {
+    "all": {
+      "n": 300,
+      "base": {
+        "right": 14,
+        "wrong": 7,
+        "defer": 279
+      },
+      "review": {
+        "right": 14,
+        "wrong": 7,
+        "defer": 279
+      }
+    },
+    "abbrev": {
+      "n": 100,
+      "base": {
+        "right": 14,
+        "wrong": 6,
+        "defer": 80
+      },
+      "review": {
+        "right": 14,
+        "wrong": 6,
+        "defer": 80
+      }
+    },
+    "extra": {
+      "n": 100,
+      "base": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 100
+      },
+      "review": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 100
+      }
+    },
+    "missing": {
+      "n": 100,
+      "base": {
+        "right": 0,
+        "wrong": 1,
+        "defer": 99
+      },
+      "review": {
+        "right": 0,
+        "wrong": 1,
+        "defer": 99
+      }
+    }
+  },
+  "closure": {
+    "太子": {
+      "n": 8742,
+      "same": 7824,
+      "costlier": 918,
+      "unreachable": 0
+    },
+    "欣澳": {
+      "n": 8742,
+      "same": 8372,
+      "costlier": 0,
+      "unreachable": 370
+    }
+  },
+  "timing": {
+    "dual": 24.786597,
+    "station": 40.473163,
+    "cold": 47.198272,
+    "dijkstra": 82.51025
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "heldout": {
+    "all": {
+      "n": 360,
+      "base": {
+        "right": 203,
+        "wrong": 5,
+        "defer": 152
+      },
+      "review": {
+        "right": 261,
+        "wrong": 0,
+        "defer": 99
+      }
+    },
+    "en": {
+      "n": 30,
+      "base": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      },
+      "review": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      }
+    },
+    "en_del": {
+      "n": 30,
+      "base": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      },
+      "review": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      }
+    },
+    "en_sub": {
+      "n": 30,
+      "base": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      },
+      "review": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      }
+    },
+    "en_swap": {
+      "n": 30,
+      "base": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      },
+      "review": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      }
+    },
+    "place": {
+      "n": 30,
+      "base": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 30
+      },
+      "review": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 30
+      }
+    },
+    "simp": {
+      "n": 30,
+      "base": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      },
+      "review": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      }
+    },
+    "trad": {
+      "n": 30,
+      "base": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      },
+      "review": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      }
+    },
+    "unlisted": {
+      "n": 30,
+      "base": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 30
+      },
+      "review": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 30
+      }
+    },
+    "zh_del": {
+      "n": 30,
+      "base": {
+        "right": 3,
+        "wrong": 0,
+        "defer": 27
+      },
+      "review": {
+        "right": 3,
+        "wrong": 0,
+        "defer": 27
+      }
+    },
+    "zh_dup": {
+      "n": 30,
+      "base": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 30
+      },
+      "review": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      }
+    },
+    "zh_sub": {
+      "n": 30,
+      "base": {
+        "right": 18,
+        "wrong": 0,
+        "defer": 12
+      },
+      "review": {
+        "right": 18,
+        "wrong": 0,
+        "defer": 12
+      }
+    },
+    "zh_swap": {
+      "n": 30,
+      "base": {
+        "right": 2,
+        "wrong": 5,
+        "defer": 23
+      },
+      "review": {
+        "right": 30,
+        "wrong": 0,
+        "defer": 0
+      }
+    }
+  },
+  "cases": {
+    "all": {
+      "n": 36,
+      "base": {
+        "right": 18,
+        "wrong": 3,
+        "defer": 15
+      },
+      "review": {
+        "right": 21,
+        "wrong": 1,
+        "defer": 14
+      }
+    },
+    "noise": {
+      "n": 12,
+      "base": {
+        "right": 6,
+        "wrong": 3,
+        "defer": 3
+      },
+      "review": {
+        "right": 9,
+        "wrong": 1,
+        "defer": 2
+      }
+    },
+    "normal": {
+      "n": 12,
+      "base": {
+        "right": 12,
+        "wrong": 0,
+        "defer": 0
+      },
+      "review": {
+        "right": 12,
+        "wrong": 0,
+        "defer": 0
+      }
+    },
+    "outside": {
+      "n": 12,
+      "base": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 12
+      },
+      "review": {
+        "right": 0,
+        "wrong": 0,
+        "defer": 12
+      }
+    }
+  }
+}

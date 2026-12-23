@@ -1,0 +1,414 @@
+{
+  "seed": 20261216,
+  "metrics": {
+    "exact": {
+      "threshold": 1,
+      "dev": {
+        "n": 240,
+        "accepted": 60,
+        "correct": 60,
+        "wrong": 0,
+        "defer": 180,
+        "coverage": 0.25,
+        "risk": 0.0,
+        "correct_rate": 0.25,
+        "false_open": 0
+      },
+      "test": {
+        "n": 360,
+        "accepted": 90,
+        "correct": 90,
+        "wrong": 0,
+        "defer": 270,
+        "coverage": 0.25,
+        "risk": 0.0,
+        "correct_rate": 0.25,
+        "false_open": 0
+      }
+    },
+    "always": {
+      "threshold": 0,
+      "dev": {
+        "n": 240,
+        "accepted": 240,
+        "correct": 181,
+        "wrong": 59,
+        "defer": 0,
+        "coverage": 1.0,
+        "risk": 0.24583333333333332,
+        "correct_rate": 0.7541666666666667,
+        "false_open": 40
+      },
+      "test": {
+        "n": 360,
+        "accepted": 360,
+        "correct": 262,
+        "wrong": 98,
+        "defer": 0,
+        "coverage": 1.0,
+        "risk": 0.2722222222222222,
+        "correct_rate": 0.7277777777777777,
+        "false_open": 60
+      }
+    },
+    "score": {
+      "threshold": 0.77,
+      "dev": {
+        "n": 240,
+        "accepted": 107,
+        "correct": 107,
+        "wrong": 0,
+        "defer": 133,
+        "coverage": 0.44583333333333336,
+        "risk": 0.0,
+        "correct_rate": 0.44583333333333336,
+        "false_open": 0
+      },
+      "test": {
+        "n": 360,
+        "accepted": 168,
+        "correct": 168,
+        "wrong": 0,
+        "defer": 192,
+        "coverage": 0.4666666666666667,
+        "risk": 0.0,
+        "correct_rate": 0.4666666666666667,
+        "false_open": 0
+      }
+    },
+    "ablation": {
+      "threshold": 0.76,
+      "dev": {
+        "n": 240,
+        "accepted": 130,
+        "correct": 130,
+        "wrong": 0,
+        "defer": 110,
+        "coverage": 0.5416666666666666,
+        "risk": 0.0,
+        "correct_rate": 0.5416666666666666,
+        "false_open": 0
+      },
+      "test": {
+        "n": 360,
+        "accepted": 194,
+        "correct": 194,
+        "wrong": 0,
+        "defer": 166,
+        "coverage": 0.5388888888888889,
+        "risk": 0.0,
+        "correct_rate": 0.5388888888888889,
+        "false_open": 0
+      }
+    },
+    "full": {
+      "threshold": 0.7,
+      "dev": {
+        "n": 240,
+        "accepted": 140,
+        "correct": 139,
+        "wrong": 1,
+        "defer": 100,
+        "coverage": 0.5833333333333334,
+        "risk": 0.007142857142857143,
+        "correct_rate": 0.5791666666666667,
+        "false_open": 0
+      },
+      "test": {
+        "n": 360,
+        "accepted": 208,
+        "correct": 203,
+        "wrong": 5,
+        "defer": 152,
+        "coverage": 0.5777777777777777,
+        "risk": 0.02403846153846154,
+        "correct_rate": 0.5638888888888889,
+        "false_open": 0
+      }
+    }
+  },
+  "breakdown": {
+    "trad": {
+      "n": 30,
+      "accepted": 30,
+      "correct": 30,
+      "wrong": 0,
+      "defer": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "correct_rate": 1.0,
+      "false_open": 0
+    },
+    "simp": {
+      "n": 30,
+      "accepted": 30,
+      "correct": 30,
+      "wrong": 0,
+      "defer": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "correct_rate": 1.0,
+      "false_open": 0
+    },
+    "en": {
+      "n": 30,
+      "accepted": 30,
+      "correct": 30,
+      "wrong": 0,
+      "defer": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "correct_rate": 1.0,
+      "false_open": 0
+    },
+    "zh_del": {
+      "n": 30,
+      "accepted": 3,
+      "correct": 3,
+      "wrong": 0,
+      "defer": 27,
+      "coverage": 0.1,
+      "risk": 0.0,
+      "correct_rate": 0.1,
+      "false_open": 0
+    },
+    "zh_sub": {
+      "n": 30,
+      "accepted": 18,
+      "correct": 18,
+      "wrong": 0,
+      "defer": 12,
+      "coverage": 0.6,
+      "risk": 0.0,
+      "correct_rate": 0.6,
+      "false_open": 0
+    },
+    "zh_dup": {
+      "n": 30,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "defer": 30,
+      "coverage": 0.0,
+      "risk": null,
+      "correct_rate": 0.0,
+      "false_open": 0
+    },
+    "zh_swap": {
+      "n": 30,
+      "accepted": 7,
+      "correct": 2,
+      "wrong": 5,
+      "defer": 23,
+      "coverage": 0.23333333333333334,
+      "risk": 0.7142857142857143,
+      "correct_rate": 0.06666666666666667,
+      "false_open": 0
+    },
+    "en_del": {
+      "n": 30,
+      "accepted": 30,
+      "correct": 30,
+      "wrong": 0,
+      "defer": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "correct_rate": 1.0,
+      "false_open": 0
+    },
+    "en_sub": {
+      "n": 30,
+      "accepted": 30,
+      "correct": 30,
+      "wrong": 0,
+      "defer": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "correct_rate": 1.0,
+      "false_open": 0
+    },
+    "en_swap": {
+      "n": 30,
+      "accepted": 30,
+      "correct": 30,
+      "wrong": 0,
+      "defer": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "correct_rate": 1.0,
+      "false_open": 0
+    },
+    "unlisted": {
+      "n": 30,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "defer": 30,
+      "coverage": 0.0,
+      "risk": null,
+      "correct_rate": 0.0,
+      "false_open": 0
+    },
+    "place": {
+      "n": 30,
+      "accepted": 0,
+      "correct": 0,
+      "wrong": 0,
+      "defer": 30,
+      "coverage": 0.0,
+      "risk": null,
+      "correct_rate": 0.0,
+      "false_open": 0
+    }
+  },
+  "model": {
+    "features": [
+      "bias",
+      "score",
+      "margin",
+      "exact",
+      "length",
+      "latin",
+      "tied",
+      "length_diff"
+    ],
+    "weights": [
+      0.24189448725528173,
+      2.4618822322590628,
+      0.6709029390551061,
+      0.7130858943770424,
+      -1.3039871289942344,
+      2.372665465098031,
+      -1.49410945326178,
+      -3.2451475224954582
+    ],
+    "threshold": 0.7
+  },
+  "ablation_weights": [
+    -0.84951392550505,
+    3.5858374653886727,
+    0,
+    0.8912727896088136,
+    -0.945143130026365,
+    2.2759239907169566,
+    0,
+    -2.5955445717046297
+  ],
+  "network": {
+    "stations": 95,
+    "services": 11,
+    "states": 133,
+    "edges": 176
+  },
+  "routing": {
+    "0": {
+      "n": 8930,
+      "verified": 8930,
+      "avg_changes": 1.5509518477043673,
+      "avg_rides": 9.250391937290033,
+      "change_counts": {
+        "1": 3248,
+        "2": 2686,
+        "0": 1426,
+        "3": 1110,
+        "4": 400,
+        "5": 60
+      },
+      "dijkstra": {
+        "mean": 70.51959686450168,
+        "median": 73.0,
+        "p95": 129,
+        "total": 629740
+      },
+      "station": {
+        "mean": 19.839417693169093,
+        "median": 19.0,
+        "p95": 39,
+        "total": 177166
+      },
+      "dual": {
+        "mean": 19.839417693169093,
+        "median": 19.0,
+        "p95": 39,
+        "total": 177166
+      }
+    },
+    "3": {
+      "n": 8930,
+      "verified": 8930,
+      "avg_changes": 1.1079507278835385,
+      "avg_rides": 9.87144456886898,
+      "change_counts": {
+        "1": 4588,
+        "2": 2464,
+        "0": 1752,
+        "3": 126
+      },
+      "dijkstra": {
+        "mean": 68.42653975363942,
+        "median": 70.0,
+        "p95": 128,
+        "total": 611049
+      },
+      "station": {
+        "mean": 28.370996640537513,
+        "median": 26.0,
+        "p95": 63,
+        "total": 253353
+      },
+      "dual": {
+        "mean": 16.455767077267637,
+        "median": 15.0,
+        "p95": 34,
+        "total": 146950
+      }
+    },
+    "8": {
+      "n": 8930,
+      "verified": 8930,
+      "avg_changes": 1.044120940649496,
+      "avg_rides": 10.200895856662934,
+      "change_counts": {
+        "1": 4982,
+        "2": 2078,
+        "0": 1808,
+        "3": 62
+      },
+      "dijkstra": {
+        "mean": 66.693281075028,
+        "median": 67.0,
+        "p95": 128,
+        "total": 595571
+      },
+      "station": {
+        "mean": 36.96718924972004,
+        "median": 32.0,
+        "p95": 85,
+        "total": 330117
+      },
+      "dual": {
+        "mean": 16.00761478163494,
+        "median": 15.0,
+        "p95": 31,
+        "total": 142948
+      }
+    }
+  },
+  "repeated": {
+    "score": {
+      "coverage": 0.4638888888888889,
+      "risk": 0.010572176207452598,
+      "correct_rate": 0.4588888888888889
+    },
+    "ablation": {
+      "coverage": 0.5372222222222222,
+      "risk": 0.005159980770257999,
+      "correct_rate": 0.5344444444444444
+    },
+    "full": {
+      "coverage": 0.5672222222222222,
+      "risk": 0.024421054947459823,
+      "correct_rate": 0.5533333333333333
+    }
+  }
+}
