@@ -1,0 +1,37 @@
+type	query	start	end
+normal	唔該，喺旺角東去香港大學點搭呀？	旺角東	香港大學
+normal	由沙田圍去沙田要轉幾次車？	沙田圍	沙田
+normal	我而家喺 HKU，想去黃大仙呀	香港大學	黃大仙
+normal	铜锣湾站到九龙塘站怎么走？	銅鑼灣	九龍塘
+normal	TST → Mong Kok East	尖沙咀	旺角東
+normal	從尖東到尖沙咀	尖東	尖沙咀
+normal	我喺日出康城去寶琳點樣搭？	康城	寶琳
+normal	喺大學去港大點搭？	大學	香港大學
+normal	从罗湖到落马洲怎么走？	羅湖	落馬洲
+normal	由荃灣西去荃灣搭咩線？	荃灣西	荃灣
+normal	灣仔去灣仔	灣仔	灣仔
+normal	從迪士尼站到海洋公園站	迪士尼	海洋公園
+noise	我喺灣柴想去尖沙嘴	柴灣	尖沙咀
+noise	荃湾西站到何文田田	荃灣西	何文田
+noise	从铜罗湾去观唐怎么走	銅鑼灣	觀塘
+noise	由九龍堂去旺角點搭？	九龍塘	旺角
+noise	由深水步去太子	深水埗	太子
+noise	由Tsim Sha Tui到Mong Kok E	尖沙咀	旺角東
+noise	唔該，屏朗去兆康點搭車？	朗屏	兆康
+noise	从炮台山到西营磐怎么走？	炮台山	西營盤
+noise	由尖沙去葵芳	尖沙咀	葵芳
+noise	喺太古去銅鑼彎點行？	太古	銅鑼灣
+noise	从钻石山到将军奥	鑽石山	將軍澳
+noise	喺Wanchai去Causewy Bay點搭	灣仔	銅鑼灣
+outside	我喺機場去中環點搭？	-	中環
+outside	旺角去九龍城點樣搭？	旺角	-
+outside	我喺香港西九龍去中環	-	中環
+outside	喺九龍公園去油麻地	-	油麻地
+outside	由金鐘去維多利亞公園	金鐘	-
+outside	喺馬場去沙田	-	沙田
+outside	太古城到荃灣	-	荃灣
+outside	由黃埔去深圳灣口岸	黃埔	-
+outside	銅鑼灣去北角碼頭	銅鑼灣	-
+outside	由灣仔去香港站附近	灣仔	-
+outside	尖沙咀去香港仔	尖沙咀	-
+outside	從廣州東站到旺角	-	旺角
