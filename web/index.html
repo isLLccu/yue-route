@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>粤路 · 港铁路径检索</title>
+<link href="/style.css" rel="stylesheet">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg viewBox="0 0 40 40" width="38" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#086253"/><path d="M11 11 L20 20 V30 M29 11L20 20" stroke="#edfff8" fill="none" stroke-width="4"/><g fill="#b8ee9d"><circle cx="11" cy="11" r="3.4"/><circle cx="29" cy="11" r="3.4"/><circle cx="20" cy="30" r="3.4"/></g></svg>粤路 <span>YueRoute</span></div>
+<nav><button class="active" id="home">路线查询</button><button id="bench">实验结果</button><a href="/demo">运行演示</a></nav>
+<div class="status"><i></i> 静态路网 &nbsp; / &nbsp; <span id="size">载入中</span></div>
+</div></header>
+<main class="wrap">
+<section id="search">
+<form id="form"><div class="question"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" stroke-width="2" fill="none"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></g></svg>
+<input id="q" value="喺香港大學去彩虹點搭？" type="text" placeholder="输入起点、终点，例如「由金鐘去尖沙咀點搭？」" maxlength="128" aria-label="路线问句" autocomplete="off"><button type="button" id="clear" aria-label="清空问句">×</button></div>
+<button class="go" type="submit">查询路线　→</button></form>
+<div class="examples"><span>试一试</span><button data-q="喺香港大學去彩虹點搭？">港大到彩虹</button><button data-q="由油塘去何文田要轉幾次車？">比较换乘</button><button data-q="我喺灣柴想去尖沙嘴">错字复核</button><button data-q="由九龍堂去旺角點搭？">站名歧义</button><button data-q="由寶琳去康城點搭？">同线换车</button></div>
+<div class="grid">
+<article class="card maincard">
+<div class="settings"><div class="modes"><button data-w="0">少走站</button><button data-w="3" class="selected">均衡</button><button data-w="8">少换乘</button></div>
+<label>模拟封站 <select id="closed" aria-label="模拟封站"><option value="">无</option></select></label></div>
+<div id="output" aria-live="polite"></div></article>
+<aside><section class="card" id="confidence"></section><section class="card" id="counts"></section></aside></div>
+</section>
+<section id="stats" hidden></section>
+<footer><span>站序依据港铁公开资料整理，未纳入机场快线、马场站及实时班次。</span><span>实验代价不代表车程或票价。</span></footer>
+</main>
+</body></html>
